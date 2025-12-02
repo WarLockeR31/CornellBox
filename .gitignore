@@ -1,41 +1,59 @@
-# Prerequisites
-*.d
+# Rider
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
 
-# Compiled Object files
-*.slo
-*.lo
-*.o
+# C++ General & Compiled binaries
+*.exe
+*.dll
+*.so
+*.dylib
+*.lib
+*.a
 *.obj
-
-# Precompiled Headers
+*.o
+*.pdb
+*.ilk
+*.exp
+*.map
 *.gch
 *.pch
 
-# Linker files
-*.ilk
+bin/
+obj/
+lib/
+Debug/
+Release/
+x64/
+x86/
+build/
 
-# Debugger Files
-*.pdb
+# CMake 
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+Makefile
+CTestTestfile.cmake
+_deps/
 
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.opensdf
+*.sdf
+*.cache
+*.dat
 
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
-
-# debug information files
-*.dwo
+# OS Specific
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
